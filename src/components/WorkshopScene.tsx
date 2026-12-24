@@ -365,10 +365,10 @@ export const WorkshopScene = memo(function WorkshopScene({
       /Mobi|Android|iPhone|iPad/i.test(window.navigator.userAgent)
 
     const webglRenderer = new THREE.WebGLRenderer({
-      antialias: !isMobile,
+      antialias: true,
       powerPreference: 'high-performance',
     })
-    webglRenderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.05 : 1.25))
+    webglRenderer.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.75 : 1.25))
     webglRenderer.setSize(width, height)
     webglHost.innerHTML = ''
     webglHost.appendChild(webglRenderer.domElement)

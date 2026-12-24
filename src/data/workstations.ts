@@ -312,7 +312,7 @@ export const FOUNDER_DOSSIER = {
   website: 'https://harixindustries.is-a.dev',
   github: 'https://github.com/HarishNeralla2006',
   linkedin: 'https://www.linkedin.com/in/harish-neralla-b8570733b',
-  leetcode: 'https://leetcode.com/u/HarishNeralla2006',
+  leetcode: 'https://leetcode.com/u/mr_hn/',
   skillsMatrix: [
     {
       group: 'Languages & Algorithms',

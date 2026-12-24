@@ -563,9 +563,9 @@ export const MonitorScreen = memo(function MonitorScreen({
               href="/HarishNerallaResume.pdf"
               download="Harish_Neralla_Resume.pdf"
               onClick={() => playHudSfx('focus', sfxEnabled)}
-              className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 font-mono text-[10px] font-bold tracking-wide text-slate-950 shadow-sm transition-transform hover:scale-[1.03] hover:bg-cyan-100"
+              className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 font-mono text-[11px] font-bold tracking-wider text-slate-950 shadow-[0_0_24px_rgba(103,232,249,0.4)] transition-transform hover:scale-[1.03] hover:bg-cyan-100 sm:px-5 sm:py-2 sm:text-xs"
             >
-              <Download className="h-3 w-3" /> RESUME PDF
+              <Download className="h-3.5 w-3.5 sm:h-4 sm:w-4" /> DOWNLOAD RESUME
             </a>
           )}
           {station.liveUrl && (
@@ -609,7 +609,7 @@ export const MonitorScreen = memo(function MonitorScreen({
       </header>
 
       {/* Project Objective Hero Strip with Custom Micro-Animation */}
-      <div className="relative z-10 flex items-center justify-between gap-3 border-b border-white/8 bg-white/[0.025] px-4 py-3 sm:px-6">
+      <div className="relative z-10 flex flex-wrap items-center justify-between gap-3 border-b border-white/8 bg-white/[0.025] px-4 py-3 sm:flex-nowrap sm:px-6">
         <div className="min-w-0 flex-1">
           <div className="font-mono text-[9.5px] tracking-[0.2em] text-cyan-300/75 uppercase">
             Project Objective
@@ -617,6 +617,16 @@ export const MonitorScreen = memo(function MonitorScreen({
           <p className="mt-1 text-xs leading-snug font-medium text-white/92 sm:text-[13.5px]">
             {station.objective}
           </p>
+          {station.id === 'jarvis' && (
+            <a
+              href="/HarishNerallaResume.pdf"
+              download="Harish_Neralla_Resume.pdf"
+              onClick={() => playHudSfx('focus', sfxEnabled)}
+              className="mt-2.5 inline-flex items-center gap-2 rounded-lg border border-cyan-300/50 bg-cyan-400/18 px-3.5 py-1.5 font-mono text-[10.5px] font-bold tracking-wider text-white transition-colors hover:bg-cyan-400/30"
+            >
+              <Download className="h-3.5 w-3.5 text-cyan-200" /> HARISH_NERALLA_RESUME.PDF · DOWNLOAD
+            </a>
+          )}
         </div>
         <ProjectObjectiveAnim id={station.id} />
       </div>

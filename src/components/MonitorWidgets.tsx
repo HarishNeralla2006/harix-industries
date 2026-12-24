@@ -3,6 +3,7 @@ import {
   Check,
   Copy,
   Cpu,
+  Download,
   ExternalLink,
   Mail,
   Play,
@@ -271,6 +272,14 @@ export function FounderDossierPanel({ sfxEnabled }: WidgetProps) {
       </div>
 
       <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+        <a
+          href="/HarishNerallaResume.pdf"
+          download="Harish_Neralla_Resume.pdf"
+          onClick={(e) => e.stopPropagation()}
+          className="inline-flex items-center gap-1.5 rounded bg-white px-3 py-1 font-mono text-[10.5px] font-bold text-slate-950 hover:bg-cyan-100"
+        >
+          <Download className="h-3 w-3" /> DOWNLOAD RESUME
+        </a>
         <button
           type="button"
           onClick={(e) => {

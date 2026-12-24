@@ -10,6 +10,7 @@ import {
   Code2,
   Compass,
   Cpu,
+  Download,
   ExternalLink,
   Gamepad2,
   HelpCircle,
@@ -385,6 +386,17 @@ export function App() {
             <span className="hidden sm:inline">MISSION </span>
             <span>{missionClues.length}/5</span>
           </button>
+
+          <a
+            href="/HarishNerallaResume.pdf"
+            download="Harish_Neralla_Resume.pdf"
+            onClick={() => playHudSfx('focus', sfxEnabled)}
+            className="flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[11px] font-bold tracking-wide text-slate-950 shadow-[0_0_20px_rgba(103,232,249,0.28)] transition-transform hover:scale-[1.03] hover:bg-cyan-100 sm:px-3.5"
+            title="Download Harish Neralla Resume (PDF)"
+          >
+            <Download className="h-3.5 w-3.5" />
+            <span>Resume</span>
+          </a>
         </div>
 
         <div className="vision-glass pointer-events-auto flex items-center gap-0.5 rounded-full p-1 sm:gap-1 sm:p-1.5">
